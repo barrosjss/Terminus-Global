@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Terminus - A terminal-based adventure game to learn Linux commands">
+    <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+    <meta http-equiv="Pragma" content="no-cache">
+    <meta http-equiv="Expires" content="0">
+    <title>Terminus - Terminal Learning Game</title>
+    <link rel="stylesheet" href="css/styles.css?v=5">
+</head>
+<body>
+    <header class="game-header">
+        <h1 class="game-title">Terminus</h1>
+        <div class="language-selector">
+            <label for="language" data-i18n="selectLanguage">Language:</label>
+            <select id="language" aria-label="Select language">
+                <option value="en">English</option>
+                <option value="es">Español</option>
+            </select>
+        </div>
+    </header>
+
+    <main class="game-container">
+        <section class="visual-panel" aria-live="polite">
+            <div id="scene-display" class="scene-display">
+                <div class="scene-placeholder" data-i18n="welcomeScene">Welcome to Terminus</div>
+            </div>
+            <div id="location-info" class="location-info">
+                <span data-i18n="currentLocation">Location:</span> <span id="current-room">Home</span>
+            </div>
+        </section>
+
+        <section class="terminal-panel" aria-label="Terminal">
+            <div id="terminal" class="terminal" role="log" aria-live="polite" aria-atomic="false">
+                <div class="terminal-output" id="terminal-output"></div>
+                <div class="terminal-input-line">
+                    <span class="prompt" aria-hidden="true">$</span>
+                    <input 
+                        type="text" 
+                        id="terminal-input" 
+                        class="terminal-input" 
+                        autocomplete="off" 
+                        autocorrect="off" 
+                        autocapitalize="off" 
+                        spellcheck="false"
+                        aria-label="Terminal command input"
+                    >
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="game-footer">
+        <div class="commands-hint">
+            <span data-i18n="typeHelp">Type 'help' for available commands</span>
+        </div>
+        <div class="game-controls">
+            <button id="reset-game" class="btn btn-secondary" data-i18n="resetGame">Reset Game</button>
+            <button id="toggle-sound" class="btn btn-secondary" data-i18n="toggleSound">Sound: Off</button>
+        </div>
+    </footer>
+
+    <script type="module" src="js/main.js?v=17"></script>
+</body>
+</html>

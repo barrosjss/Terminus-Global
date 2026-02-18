@@ -1,0 +1,142 @@
+{
+    "gameTitle": "Terminus",
+    "selectLanguage": "Language:",
+    "welcomeScene": "Welcome to Terminus",
+    "currentLocation": "Location:",
+    "typeHelp": "Type 'help' for available commands",
+    "resetGame": "Reset Game",
+    "toggleSound": "Sound: Off",
+    "toggleSoundOn": "Sound: On",
+    
+    "welcome": "Welcome to Terminus! A terminal-based adventure game.\nType 'help' to see available commands.",
+    "goodbye": "Thanks for playing Terminus! See you next time.",
+    
+    "errors": {
+        "commandNotFound": "Command not found: {{command}}. Type 'help' for available commands.",
+        "invalidArguments": "Invalid arguments for command: {{command}}",
+        "roomNotFound": "Cannot find location: {{room}}",
+        "itemNotFound": "Cannot find item: {{item}}",
+        "permissionDenied": "Permission denied: {{action}}",
+        "invalidPath": "Invalid path: {{path}}",
+        "noManual": "No manual entry for: {{command}}",
+        "chestLocked": "The chest is locked. You need a key."
+    },
+    
+    "commands": {
+        "help": {
+            "description": "Show available commands",
+            "usage": "help [command]",
+            "details": "Display help information for all commands or a specific command."
+        },
+        "cd": {
+            "description": "Change directory/location",
+            "usage": "cd <location>",
+            "details": "Move to a different location. Use 'cd ..' to go back."
+        },
+        "ls": {
+            "description": "List surroundings",
+            "usage": "ls",
+            "details": "Show locations you can visit and items you can interact with."
+        },
+        "pwd": {
+            "description": "Print working directory",
+            "usage": "pwd",
+            "details": "Show your current location."
+        },
+        "less": {
+            "description": "Examine an item",
+            "usage": "less <item>",
+            "details": "Look closely at an item to learn more about it."
+        },
+        "man": {
+            "description": "Read manual pages",
+            "usage": "man <command>",
+            "details": "Display detailed information about a command."
+        },
+        "mv": {
+            "description": "Move item",
+            "usage": "mv <item> <location>",
+            "details": "Move an item from one location to another."
+        },
+        "cp": {
+            "description": "Copy item",
+            "usage": "cp <item> <newname>",
+            "details": "Create a copy of an item."
+        },
+        "rm": {
+            "description": "Remove item",
+            "usage": "rm <item>",
+            "details": "Delete an item permanently."
+        },
+        "touch": {
+            "description": "Create item",
+            "usage": "touch <name>",
+            "details": "Create a new empty item."
+        },
+        "grep": {
+            "description": "Search text",
+            "usage": "grep <pattern> <item>",
+            "details": "Search for text within an item."
+        },
+        "sudo": {
+            "description": "Execute as superuser",
+            "usage": "sudo <command>",
+            "details": "Execute a command with elevated privileges."
+        },
+        "exit": {
+            "description": "Exit the game",
+            "usage": "exit",
+            "details": "Save and exit the game."
+        }
+    },
+    
+    "rooms": {
+        "home": {
+            "name": "Home",
+            "description": "You are in the comfort of your own home."
+        },
+        "westernForest": {
+            "name": "Western Forest",
+            "description": "You enter and travel deep into the Mystical Western Forest. The trees here are ancient and tall, their branches forming a canopy that blocks most of the sunlight."
+        },
+        "spellCastingAcademy": {
+            "name": "Spell Casting Academy",
+            "description": "You have arrived at the Spell Casting Academy, the Elite School of Magic. The grand towers reach toward the sky, shimmering with magical energy."
+        },
+        "cave": {
+            "name": "Dark Cave",
+            "description": "You stand at the entrance of a dark cave. A cold breeze emanates from within, carrying the scent of damp earth and mystery."
+        },
+        "terminusTown": {
+            "name": "Terminus Town",
+            "description": "Welcome to Terminus Town, a bustling hub of adventurers and merchants. The cobblestone streets are lined with shops and taverns."
+        }
+    },
+    
+    "items": {
+        "welcomeLetter": {
+            "name": "WelcomeLetter",
+            "description": "Welcome, traveler! If you are new to this world, begin by exploring your surroundings. Use 'ls' to see what's around you, and 'cd' to move between locations. Use 'less' to examine items closely."
+        },
+        "sign": {
+            "name": "Sign",
+            "description": "Spell Casting Academy: The Elite School of Magic. Established 1247. Entrance exam required for admission."
+        },
+        "boulder": {
+            "name": "Boulder",
+            "description": "A massive boulder blocks the path. It looks like it could be moved with enough effort."
+        },
+        "chest": {
+            "name": "Chest",
+            "description": "A sturdy wooden chest with iron bands. It is an executable script that requires administrator privileges (sudo)."
+        }
+    },
+    
+    "story": {
+        "intro": "You find yourself at the beginning of a great adventure. The world of Terminus awaits, filled with magic, mystery, and the power of the command line.",
+        "level1Start": "Your journey begins at home. A letter lies on your table, and the Western Forest beckons beyond your door.",
+        "academyEntrance": "The Academy guards block your path. 'Show us your potential,' they say, 'and you may enter.'",
+        "caveUnlocked": "The boulder rolls aside, revealing the dark cave entrance. What secrets lie within?",
+        "foundKey": "You found a small brass key! It might be useful somewhere."
+    }
+}

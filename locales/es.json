@@ -1,0 +1,142 @@
+{
+    "gameTitle": "Terminus",
+    "selectLanguage": "Idioma:",
+    "welcomeScene": "Bienvenido a Terminus",
+    "currentLocation": "Ubicación:",
+    "typeHelp": "Escribe 'help' para ver los comandos disponibles",
+    "resetGame": "Reiniciar Juego",
+    "toggleSound": "Sonido: Apagado",
+    "toggleSoundOn": "Sonido: Encendido",
+    
+    "welcome": "¡Bienvenido a Terminus! Un juego de aventura basado en terminal.\nEscribe 'help' para ver los comandos disponibles.",
+    "goodbye": "¡Gracias por jugar Terminus! Hasta la próxima.",
+    
+    "errors": {
+        "commandNotFound": "Comando no encontrado: {{command}}. Escribe 'help' para ver los comandos disponibles.",
+        "invalidArguments": "Argumentos inválidos para el comando: {{command}}",
+        "roomNotFound": "No se puede encontrar la ubicación: {{room}}",
+        "itemNotFound": "No se puede encontrar el objeto: {{item}}",
+        "permissionDenied": "Permiso denegado: {{action}}",
+        "invalidPath": "Ruta inválida: {{path}}",
+        "noManual": "No hay entrada de manual para: {{command}}",
+        "chestLocked": "El cofre está cerrado. Necesitas una llave."
+    },
+    
+    "commands": {
+        "help": {
+            "description": "Mostrar comandos disponibles",
+            "usage": "help [comando]",
+            "details": "Muestra información de ayuda para todos los comandos o un comando específico."
+        },
+        "cd": {
+            "description": "Cambiar directorio/ubicación",
+            "usage": "cd <ubicación>",
+            "details": "Moverse a una ubicación diferente. Usa 'cd ..' para volver atrás."
+        },
+        "ls": {
+            "description": "Listar alrededores",
+            "usage": "ls",
+            "details": "Muestra las ubicaciones que puedes visitar y los objetos con los que puedes interactuar."
+        },
+        "pwd": {
+            "description": "Mostrar directorio actual",
+            "usage": "pwd",
+            "details": "Muestra tu ubicación actual."
+        },
+        "less": {
+            "description": "Examinar un objeto",
+            "usage": "less <objeto>",
+            "details": "Observa de cerca un objeto para aprender más sobre él."
+        },
+        "man": {
+            "description": "Leer páginas del manual",
+            "usage": "man <comando>",
+            "details": "Muestra información detallada sobre un comando."
+        },
+        "mv": {
+            "description": "Mover objeto",
+            "usage": "mv <objeto> <ubicación>",
+            "details": "Mueve un objeto de una ubicación a otra."
+        },
+        "cp": {
+            "description": "Copiar objeto",
+            "usage": "cp <objeto> <nuevonombre>",
+            "details": "Crea una copia de un objeto."
+        },
+        "rm": {
+            "description": "Eliminar objeto",
+            "usage": "rm <objeto>",
+            "details": "Elimina un objeto permanentemente."
+        },
+        "touch": {
+            "description": "Crear objeto",
+            "usage": "touch <nombre>",
+            "details": "Crea un nuevo objeto vacío."
+        },
+        "grep": {
+            "description": "Buscar texto",
+            "usage": "grep <patrón> <objeto>",
+            "details": "Busca texto dentro de un objeto."
+        },
+        "sudo": {
+            "description": "Ejecutar como superusuario",
+            "usage": "sudo <comando>",
+            "details": "Ejecuta un comando con privilegios elevados."
+        },
+        "exit": {
+            "description": "Salir del juego",
+            "usage": "exit",
+            "details": "Guarda y sale del juego."
+        }
+    },
+    
+    "rooms": {
+        "home": {
+            "name": "Hogar",
+            "description": "Estás en la comodidad de tu propia casa."
+        },
+        "westernForest": {
+            "name": "Bosque del Oeste",
+            "description": "Entras y viajas profundamente dentro del Místico Bosque del Oeste. Los árboles aquí son antiguos y altos, sus ramas forman un dosel que bloquea la mayor parte de la luz solar."
+        },
+        "spellCastingAcademy": {
+            "name": "Academia de Hechicería",
+            "description": "Has llegado a la Academia de Hechicería, la Escuela Élite de Magia. Las grandes torres se elevan hacia el cielo, brillando con energía mágica."
+        },
+        "cave": {
+            "name": "Cueva Oscura",
+            "description": "Estás parado en la entrada de una cueva oscura. Una brisa fría emana desde el interior, llevando el aroma de tierra húmeda y misterio."
+        },
+        "terminusTown": {
+            "name": "Pueblo Terminus",
+            "description": "Bienvenido al Pueblo Terminus, un bullicioso centro de aventureros y comerciantes. Las calles de adoquines están bordeadas de tiendas y tabernas."
+        }
+    },
+    
+    "items": {
+        "welcomeLetter": {
+            "name": "CartaDeBienvenida",
+            "description": "¡Bienvenido, viajero! Si eres nuevo en este mundo, comienza explorando tus alrededores. Usa 'ls' para ver qué hay a tu alrededor, y 'cd' para moverte entre ubicaciones. Usa 'less' para examinar objetos de cerca."
+        },
+        "sign": {
+            "name": "Letrero",
+            "description": "Academia de Hechicería: La Escuela Élite de Magia. Fundada en 1247. Se requiere examen de admisión."
+        },
+        "boulder": {
+            "name": "Roca",
+            "description": "Una roca masiva bloquea el camino. Parece que podría moverse con suficiente esfuerzo."
+        },
+        "chest": {
+            "name": "Cofre",
+            "description": "Un cofre de madera resistente con bandas de hierro. Es un script ejecutable que requiere privilegios de administrador (sudo)."
+        }
+    },
+    
+    "story": {
+        "intro": "Te encuentras al comienzo de una gran aventura. El mundo de Terminus te espera, lleno de magia, misterio y el poder de la línea de comandos.",
+        "level1Start": "Tu viaje comienza en casa. Una carta yace sobre tu mesa, y el Bosque del Oeste te llama más allá de tu puerta.",
+        "academyEntrance": "Los guardias de la Academia bloquean tu camino. 'Muéstranos tu potencial,' dicen, 'y podrás entrar.'",
+        "caveUnlocked": "La roca se aparta, revelando la entrada de la cueva oscura. ¿Qué secretos yacen dentro?",
+        "foundKey": "¡Encontraste una pequeña llave de latón! Podría ser útil en algún lugar."
+    }
+}
